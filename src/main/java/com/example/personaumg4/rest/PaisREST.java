@@ -1,5 +1,6 @@
 package com.example.personaumg4.rest;
 
+import java.net.URI;
 import java.util.List;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -25,7 +26,6 @@ public class PaisREST {
     private ResponseEntity<List<Pais>> getAllPaises (){
         return ResponseEntity.ok(paisService.findAll());
     }
-
 
 }
 
